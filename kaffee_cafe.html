@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kaffee Cafe</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+/* GLOBAL */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#fff7ef,#ffe4c4);
+}
+
+/* NAVBAR */
+.navbar{
+    background:#3b2f2f;
+}
+
+.navbar-brand{
+    color:#f4c27a !important;
+    font-weight:700;
+}
+
+.nav-link{
+    color:white !important;
+    margin:0 8px;
+}
+
+/* HERO */
+.hero{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+    background:url("https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1600") center/cover no-repeat;
+    position:relative;
+    padding:20px;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.55);
+}
+
+.hero-content{
+    position:relative;
+    z-index:1;
+}
+
+.brand-name{
+    font-size:60px;
+    font-weight:800;
+    color:#f4c27a;
+}
+
+/* SECTION TITLE */
+.section-title{
+    text-align:center;
+    margin:40px 0 20px;
+    font-weight:700;
+}
+
+/* MENU CARDS */
+.card{
+    border:none;
+    border-radius:15px;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    height:200px;
+    object-fit:cover;
+}
+
+/* ABOUT */
+.about-section{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.12);
+}
+
+.about-list{
+    list-style:none;
+    padding-left:0;
+}
+
+.about-list li{
+    background:#f8efe3;
+    margin-bottom:10px;
+    padding:10px;
+    border-radius:10px;
+}
+
+/* CONTACT */
+#contact .card{
+    border-radius:15px;
+}
+
+/* FOOTER */
+footer{
+    background:#3b2f2f;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+.brand-name{
+    font-size:35px;
+}
+.hero{
+    min-height:70vh;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+<div class="container">
+
+<a class="navbar-brand" href="#home">☕ Kaffee Cafe</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#menu-section">Menu</a></li>
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="hero-content">
+
+<h1 class="brand-name">KAFFEE CAFE</h1>
+<h2 class="fw-bold">Brewing Happiness Daily ☕</h2>
+<p class="lead">Fresh Coffee • Cozy Ambience • Perfect Moments</p>
+
+<a href="#menu-section" class="btn btn-warning btn-lg mt-3">
+Explore Menu
+</a>
+
+</div>
+</section>
+
+<!-- MENU -->
+<section class="container py-5" id="menu-section">
+
+<h2 class="section-title">☕ Coffee & Snacks Menu</h2>
+
+<div class="row g-4">
+
+<div class="col-6 col-md-3">
+<div class="card shadow">
+<img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=800">
+<div class="card-body text-center">
+<h5>Espresso</h5>
+<p>Strong black coffee shot</p>
+<h6 class="text-warning fw-bold">₹120</h6>
+</div>
+</div>
+</div>
+
+<div class="col-6 col-md-3">
+<div class="card shadow">
+<img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800">
+<div class="card-body text-center">
+<h5>Cappuccino</h5>
+<p>Creamy coffee</p>
+<h6 class="text-warning fw-bold">₹150</h6>
+</div>
+</div>
+</div>
+
+<div class="col-6 col-md-3">
+<div class="card shadow">
+<img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800">
+<div class="card-body text-center">
+<h5>Cold Coffee</h5>
+<p>Chilled drink</p>
+<h6 class="text-warning fw-bold">₹180</h6>
+</div>
+</div>
+</div>
+
+<div class="col-6 col-md-3">
+<div class="card shadow">
+<img src="https://images.unsplash.com/photo-1512568400610-62da28bc8a13?w=800">
+<div class="card-body text-center">
+<h5>Mocha</h5>
+<p>Chocolate coffee</p>
+<h6 class="text-warning fw-bold">₹200</h6>
+</div>
+</div>
+</div>
+
+<div class="col-6 col-md-3">
+<div class="card shadow">
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=800">
+<div class="card-body text-center">
+<h5>Veg Burger</h5>
+<p>Crispy burger</p>
+<h6 class="text-warning fw-bold">₹160</h6>
+</div>
+</div>
+</div>
+
+<div class="col-6 col-md-3">
+<div class="card shadow">
+<img src="https://images.unsplash.com/photo-1550507992-eb63ffee0847?w=800">
+<div class="card-body text-center">
+<h5>Sandwich</h5>
+<p>Grilled sandwich</p>
+<h6 class="text-warning fw-bold">₹140</h6>
+</div>
+</div>
+</div>
+
+<div class="col-6 col-md-3">
+<div class="card shadow">
+<img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=800">
+<div class="card-body text-center">
+<h5>Brownie</h5>
+<p>Chocolate brownie</p>
+<h6 class="text-warning fw-bold">₹120</h6>
+</div>
+</div>
+</div>
+
+<div class="col-6 col-md-3">
+<div class="card shadow">
+<img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=800">
+<div class="card-body text-center">
+<h5>Donut</h5>
+<p>Sweet donut</p>
+<h6 class="text-warning fw-bold">₹90</h6>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="container py-5" id="about">
+
+<h2 class="section-title">About Us</h2>
+
+<div class="about-section">
+
+<div class="row g-4 align-items-center">
+
+<div class="col-md-6">
+<img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1000"
+class="img-fluid rounded shadow">
+</div>
+
+<div class="col-md-6">
+
+<h3>Welcome to Kaffee Cafe</h3>
+<p>We serve premium coffee with love and passion.</p>
+
+<ul class="about-list">
+<li>☕ Fresh Beans</li>
+<li>😊 Friendly Service</li>
+<li>🏡 Cozy Atmosphere</li>
+<li>⭐ Best Quality</li>
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT (UPDATED WITH SHOP INFO + FEEDBACK FORM) -->
+<section class="container py-5" id="contact">
+
+<h2 class="section-title">Contact</h2>
+
+<div class="row g-4 justify-content-center">
+
+<!-- SHOP DETAILS -->
+<div class="col-md-5">
+<div class="card shadow p-4 h-100">
+
+<h4 class="mb-3">☕ Kaffee Cafe - Erode</h4>
+
+<p>📍 Address: EVN Road, Erode, Tamil Nadu</p>
+<p>📧 Email: kaffeecafe@gmail.com</p>
+<p>📞 Phone: +91 98765 43210</p>
+
+</div>
+</div>
+
+<!-- FEEDBACK FORM -->
+<div class="col-md-7">
+<div class="card shadow p-4">
+
+<h4 class="text-center mb-3">Send Feedback ☕</h4>
+
+<form>
+
+<div class="mb-3">
+<label class="form-label">Name</label>
+<input type="text" class="form-control" placeholder="Enter your name" required>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Email</label>
+<input type="email" class="form-control" placeholder="Enter your email" required>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Phone</label>
+<input type="tel" class="form-control" placeholder="Enter phone number">
+</div>
+
+<div class="mb-3">
+<label class="form-label">Feedback</label>
+<textarea class="form-control" rows="4" placeholder="Write your feedback..." required></textarea>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Rating</label>
+<select class="form-control">
+<option>Select Rating</option>
+<option>⭐⭐⭐⭐⭐ Excellent</option>
+<option>⭐⭐⭐⭐ Good</option>
+<option>⭐⭐⭐ Average</option>
+<option>⭐⭐ Poor</option>
+</select>
+</div>
+
+<button class="btn btn-warning w-100 fw-bold">
+Send Feedback
+</button>
+
+</form>
+
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+<h4>☕ Kaffee Cafe</h4>
+<p>We brew happiness ❤️</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
